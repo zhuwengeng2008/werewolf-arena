@@ -1,0 +1,182 @@
+{
+  "archive_sha256": "031a587f2bdadb5e99878b3f9c18f2c7f16d03d865d72f0ea730df4506bd50cb",
+  "profiles": {
+    "001": {
+      "files": {
+        "werewolf/app.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/app.py",
+          "sha256": "ac17f917ed3e24af6254795ace41df979a3febf2a2b657724f29a39a8ef19202",
+          "bytes": 47363
+        },
+        "werewolf/context.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/context.py",
+          "sha256": "e2d6bf14946bb5d0092f775ab0515c98da0f0058174ab0462d67889ea6cef781",
+          "bytes": 7895
+        },
+        "werewolf/protocol.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/protocol.py",
+          "sha256": "ace34bc0fe33fdcfa719af06172b3b21615c543e6568af795392cb7386f4d576",
+          "bytes": 901
+        },
+        "werewolf/llm.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/llm.py",
+          "sha256": "450805ed8db243555e0d13f3daff135113959ce5b702dcd8191aed6cec73f454",
+          "bytes": 60058
+        },
+        "werewolf/team.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/team.py",
+          "sha256": "b855046a849b8fe6ab370cbc8e094e273307165816408c6b2bb5dbda7d256b86",
+          "bytes": 1658
+        },
+        "werewolf/speech.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/speech.py",
+          "sha256": "b7ddb87b827adf791487443869a78fb915af9aaa678214ccbbd3eb3e1f773403",
+          "bytes": 14707
+        },
+        "werewolf/vote_policy.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/vote_policy.py",
+          "sha256": "c84f3866a0dada0f9f3a6cdf8977fad76e68e1b41c97927feef6b42b2d45af07",
+          "bytes": 4777
+        },
+        "werewolf/profiles.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/profiles.py",
+          "sha256": "37d48aaf0e05f1c69a24c2588d42c7f92097abd91a25c384669cad4374db7c2a",
+          "bytes": 2813
+        },
+        "werewolf/opponents.json": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/opponents.json",
+          "sha256": "156a6d45c88fcc3a6188625fe230fc64e2d8d8c5449949172b0ac6dda3478f6b",
+          "bytes": 16314
+        },
+        "werewolf/seer/seer_agent.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/seer/seer_agent.py",
+          "sha256": "bcd251fcf5fc894aa809e3dc57bca4a1ccfecb01281e8a5b600f1bf06bcb0a01",
+          "bytes": 2440
+        },
+        "werewolf/witch/witch_agent.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/witch/witch_agent.py",
+          "sha256": "3ec2754430a3a5277f171f73ccfcc0bbc5aab3cbb7d6ac8de18ce2d8da7a1ce0",
+          "bytes": 5478
+        },
+        "werewolf/wolf/wolf_agent.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/wolf/wolf_agent.py",
+          "sha256": "62eca96551f99fac3abd31562d3ddeb9529621ca6722f10a67e852cce01d0165",
+          "bytes": 3236
+        },
+        "werewolf/villager/villager_agent.py": {
+          "member": "蒸馏集/werewolf-base-beida_001/werewolf/villager/villager_agent.py",
+          "sha256": "2e1527fab714e16f2b8dce6b19182988ef0937d418c7bc6a6f422fab804b4112",
+          "bytes": 136
+        }
+      }
+    },
+    "003": {
+      "files": {
+        "main.py": {
+          "member": "蒸馏集/werewolf-base-beida_003/main.py",
+          "sha256": "4c1938cc8735df2dac16e05f1333ca219742224f80080e843a969963309d9455",
+          "bytes": 17995
+        },
+        "agent/__init__.py": {
+          "member": "蒸馏集/werewolf-base-beida_003/agent/__init__.py",
+          "sha256": "95fbbdca9339a35068581c066664e68fa125e2a9cb87f155a591fc30a4309c61",
+          "bytes": 57
+        },
+        "agent/game.py": {
+          "member": "蒸馏集/werewolf-base-beida_003/agent/game.py",
+          "sha256": "79d9445c4383a476154c0e29751a428d6b77882cb0bb70a7d1f7a0f77fa63824",
+          "bytes": 16301
+        },
+        "agent/language.py": {
+          "member": "蒸馏集/werewolf-base-beida_003/agent/language.py",
+          "sha256": "925498f8c5d6ee4663884bd6a5b69c4081af719b0e8dec0e68b96bffc576425a",
+          "bytes": 11142
+        },
+        "agent/strategy.py": {
+          "member": "蒸馏集/werewolf-base-beida_003/agent/strategy.py",
+          "sha256": "1fc29d5235057cea7767a1e19f870cd3c936c5b434d8ffd50d6fa8272cfe1ef4",
+          "bytes": 66973
+        },
+        "agent/tells.py": {
+          "member": "蒸馏集/werewolf-base-beida_003/agent/tells.py",
+          "sha256": "951be8cc8144a26b1ca3dc08c5646c095d4d6c9c446192d07649cff0b243ec63",
+          "bytes": 7787
+        },
+        "agent/tell_model.json": {
+          "member": "蒸馏集/werewolf-base-beida_003/agent/tell_model.json",
+          "sha256": "a12a8e6893a4edde3975736990f80074d2068288566b566b42e4423a10410cb7",
+          "bytes": 5918
+        },
+        "agent/vote_model.npz": {
+          "member": "蒸馏集/werewolf-base-beida_003/agent/vote_model.npz",
+          "sha256": "01fd288dbd73a3949e19ffd0abd73b67e479f725a05b4b521617c7801a2271fa",
+          "bytes": 3570
+        }
+      }
+    },
+    "004": {
+      "files": {
+        "werewolf/decision.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/decision.py",
+          "sha256": "045651aa1bb75ca8c001708b38267c2f8fea8a5cda74cfc53cf1392fe21b1e95",
+          "bytes": 5111
+        },
+        "werewolf/game_state.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/game_state.py",
+          "sha256": "8ac26949ba3b194705f057c5a011e21ffd88cdc40cc7512bac49b7e5e241ab3e",
+          "bytes": 14369
+        },
+        "werewolf/vote_utils.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/vote_utils.py",
+          "sha256": "b79cbc1358be906323c27daec7f8b3af9a2e8f8d1362e8a6c18f24f512713463",
+          "bytes": 24300
+        },
+        "werewolf/llm_client.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/llm_client.py",
+          "sha256": "f0a5f1c1cebd21896083bcf508030bb359ed613a4452af78d341af98796ab057",
+          "bytes": 6485
+        },
+        "werewolf/seer/seer_agent.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/seer/seer_agent.py",
+          "sha256": "9e5496418ef5ee720d6fb0361a00d7f50eedcd0da17120fdd5c85ac3a7b05c76",
+          "bytes": 17092
+        },
+        "werewolf/seer/prompt.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/seer/prompt.py",
+          "sha256": "2b80ebe7a16048f45829232542f1bf3bc8e8fc087445f291e94d83fc0aa2d40e",
+          "bytes": 7458
+        },
+        "werewolf/witch/witch_agent.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/witch/witch_agent.py",
+          "sha256": "fd01671cd4a6f49341865f7644e6fcd3bb55bedae5b180e74f630c5768dbb8a5",
+          "bytes": 23240
+        },
+        "werewolf/witch/prompt.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/witch/prompt.py",
+          "sha256": "376f9f7efb66fbb0bbf454cbfbbdeba6302d27291eb4e5338d4fdb22119da329",
+          "bytes": 7635
+        },
+        "werewolf/wolf/wolf_agent.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/wolf/wolf_agent.py",
+          "sha256": "ef2e416186f843aba85c95fe7da6d4b51cf35c55705daf50d3aa2ac2d09d3b05",
+          "bytes": 28787
+        },
+        "werewolf/wolf/prompt.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/wolf/prompt.py",
+          "sha256": "b299536a6c9b92333d572af47dcca1e18fd3a42d89d8d7a4aa2f519570400660",
+          "bytes": 8262
+        },
+        "werewolf/villager/villager_agent.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/villager/villager_agent.py",
+          "sha256": "170f6e33f19253d521192cba2d302149b81fa184b4ce5945794f405549b48d64",
+          "bytes": 13321
+        },
+        "werewolf/villager/prompt.py": {
+          "member": "蒸馏集/werewolf-base-beida_004/werewolf/villager/prompt.py",
+          "sha256": "687d1a01195c86053546dbfdf31940ad676705a999b561192c108f9666c06e91",
+          "bytes": 6641
+        }
+      }
+    }
+  }
+}

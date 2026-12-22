@@ -1,0 +1,5 @@
+{
+  "method": "historical_rates_carried_forward_for_compatibility",
+  "caveat": "The rates came from the original private 141 training rooms, not the public synthetic fixture. No meaningful public re-fit or blind validation has been done.",
+  "source_sha256": "b04168c2b2740349c51af513e5a62bf3f0cbcaf5b5b2b1306c3208c62c9b21a9"
+}

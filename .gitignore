@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.venv39/
+.env
+.env.*
+!example.env
+results/
+output/
+output_*/
+PRIVATE_*
+*.secret

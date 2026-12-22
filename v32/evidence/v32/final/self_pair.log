@@ -1,0 +1,7 @@
+self_pair 1123000
+self_pair 1123001
+self_pair 1123002
+self_pair 1123003
+self_pair 1123004
+self_pair 1123005
+{'pairs': 36, 'baseline_wins': 17, 'candidate_wins': 17, 'old_win_to_loss': 0, 'old_loss_to_win': 0, 'invalid_baseline': 0, 'invalid_candidate': 0}

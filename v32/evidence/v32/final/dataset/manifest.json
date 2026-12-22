@@ -1,0 +1,172 @@
+{
+  "kind": "synthetic-legal-prefix-dataset",
+  "source_sha256": "65b939c5b0cd4dd189dea8be3c4f305f7948d47c1b2d7b1bb68bedae39cc8b14",
+  "source_meta": {
+    "version": "arena-lab-v3.2",
+    "legacy_digest": "dfb8229793242a22a85c9f80b838209e1a8b73db10b4700abe359008d58b7473",
+    "lab_sha256": "181ffef8dc789e65306c5a7ba593da8362e23b903e3252e46668421feff857c6",
+    "archive_sha256": "031a587f2bdadb5e99878b3f9c18f2c7f16d03d865d72f0ea730df4506bd50cb",
+    "external_sources": {
+      "001": "ca333bbcc92ee951a372ab2eb24ee1d55ece96950577e7567cae3563e7ce47ea",
+      "003": "ad026d3c1f30e1470b823b85521c65bf7148d5ef8558301e8250cf954235b96b",
+      "003-v25": "ad026d3c1f30e1470b823b85521c65bf7148d5ef8558301e8250cf954235b96b",
+      "004": "e048bce8e4e7fd2e68799a248dc8d62a95ef53c18188634f13b3a542f0e85c3c"
+    },
+    "trusted_sources": {
+      "r181": {
+        "requirements.txt": "f6b2bfabcc1ef6f6fe9126e395ac4317c8c339a4c5876184acf2dd54b5ffabc4",
+        "werewolf/app.py": "d7fed982c10d8b1a41fab07c65012071bae3d6f1de6a96dcfc1be19c767d2216",
+        "werewolf/bayesian_belief.py": "ccf0f7a86576497bf11553f876ffe6c062214c042b541d106195f2cd0d2271a7",
+        "werewolf/canonical_evidence.py": "ea8212e252a093bf024b2a289486af94c19be42b7e572ece56758c72cb3ddb62",
+        "werewolf/card_classifier.pkl": "3c542087ded5de28b1aa13a50108b37a23798a679ea1f4385a87db5595b77ed9",
+        "werewolf/card_templates.npz": "6b53de3a255e88d1bdbcebfc3c9a5a4117ebe47622fef371975aaaf9e4697eeb",
+        "werewolf/constraint_reasoner.py": "e576899e61f2d691c6c9dff25ed37363be83a71d56cb361f00738b110cf0f8e9",
+        "werewolf/core_vote_shadow.py": "44133128e508b5deb64a8d5c3565b80701cb6546a125d6cc78c9b31304857e8f",
+        "werewolf/good_coordination.py": "5ee1d384e632773990d1e24199e3ebda061da4621c8cf9c781861381421e6ee8",
+        "werewolf/iflow_transport.py": "32b67c1f2241a6411d03e7fc2873f2aaabf56a026f4eab74c3de505b929cb4b7",
+        "werewolf/joint_belief.py": "b787b3a8b3687a29074c237eeaf22a248c572d463102c5d19d7c92c9ad5f3379",
+        "werewolf/public_evidence.py": "0218669181539f795fa9c541be917190dd221f032146a34005f064a5fd75da26",
+        "werewolf/relationship_evidence.py": "92054fe7c4936132ed3323c81d98616001172c0101f014b7b4b6a7ab68d24088",
+        "werewolf/role_cards.py": "497c5ed5533081ac8737c02d78667bd25cf9c0c5a1b55ef226fbe09462f5b23b",
+        "werewolf/role_memory.py": "ddeb728695d9f8346cb19176e319e9d2e636d77c0278a07789e178f3e4bda4b2",
+        "werewolf/seer/leadership.py": "ca373aef23d3430f928fbfc15c5b7ae2426f7d1da742e11df13b94c25956a1ce",
+        "werewolf/seer/prompt.py": "69d67576b815094aa47e4ee6ef7efaee464c95e6b7c7bd30712b9169eaffaabb",
+        "werewolf/seer/seer_agent.py": "310d80cdae7b88290a781bb4cbc2c96ac864f6112217fc63dd79f28807cfdd58",
+        "werewolf/shared_strategy.py": "73cc3a738a3938683ad244a17d72c43eb68cabad326426761440eb61f7c5eca5",
+        "werewolf/speech_utils.py": "1f4a4e982752438c795a354e5349e92e35e15e837b0c18aff2b3b9f1ebcdcf9b",
+        "werewolf/terminal_vote_value.py": "f865bb6eae9cdfb12b33f39182bf8ca4fa18b7c761c9026cdaf9c07e242df6d5",
+        "werewolf/train_card_templates.py": "66947fc499ffa5dcaaeb45c07c970178921aea6823bb635e294d1a2eb8873fec",
+        "werewolf/train_classifier.py": "00d51da5117bb17499deb55919a7abde7f350a89d676b6a45f181598b1ec87cb",
+        "werewolf/villager/coordination.py": "1a1f1c07dae1784fe7733ba105f21be8a08da73cae5efa53f64670f45532b84e",
+        "werewolf/villager/crisis.py": "1290a7812281395b9b40b8157d5a9a11698dd510dd958fd12d0010924861fc49",
+        "werewolf/villager/prompt.py": "5d3effad68ee5cd2ab8a8949877d1f1f6acbb508f62f98482b8229243eed9ed9",
+        "werewolf/villager/report_duel.py": "ab32174c838d0ebfdb58e179943602fee06f2eabc5f8b4c5dcbbbd41cf4da15b",
+        "werewolf/villager/split_report.py": "5623e78213a2b28fc4d450ec29b5e680925dc400f70538f0e6c13feacf374ee6",
+        "werewolf/villager/villager_agent.py": "a08a2691fe3c7d2bd0cce5e7d2d3254a3d5947dfb2ace591469f587dd3971de0",
+        "werewolf/vote_utils.py": "e59ef16f77b2fa563b48849ca25b949a9df16c5bbe539837606ffeee4f4a918a",
+        "werewolf/witch/medicine.py": "bf4200a852247511dfbe828cf0b4d2c9df89144411966d07e33ff66e0b923cbb",
+        "werewolf/witch/prompt.py": "9cac2992b4cfa1ddc320f1ec46eaada74fae19bb66d24171c6ec920782bb456f",
+        "werewolf/witch/witch_agent.py": "28460608ee1e72c70e1e41234ec2dd6f58eb70e6104e3597bfd74a671eb9a1dc",
+        "werewolf/wolf/prompt.py": "8d93303138caaeda358633641ca3337d7e306962a7d4515e84870a3f5a5e80c4",
+        "werewolf/wolf/tactics.py": "b6c4bf489dacb06c95a6e382f800dc0eb5ed54629dc091b8af83d86cbaba982a",
+        "werewolf/wolf/wolf_agent.py": "032862c2e90db8c2df3daa476602948d76ab4f497820e7abe22f08408f2e9fa2"
+      }
+    },
+    "runtime": {
+      "004": [
+        {
+          "ok": true,
+          "profile": "004",
+          "python": "3.9.25",
+          "source_sha256": "e048bce8e4e7fd2e68799a248dc8d62a95ef53c18188634f13b3a542f0e85c3c",
+          "protocol": 1,
+          "mode": "local-empty",
+          "dependencies": {
+            "werewolf-agent-build-sdk": "0.0.4",
+            "openai": "1.78.1",
+            "pydantic": "2.10.6"
+          },
+          "blocks": [],
+          "source_errors": []
+        }
+      ],
+      "003": [
+        {
+          "ok": true,
+          "profile": "003",
+          "python": "3.9.25",
+          "source_sha256": "ad026d3c1f30e1470b823b85521c65bf7148d5ef8558301e8250cf954235b96b",
+          "protocol": 1,
+          "mode": "local-empty",
+          "dependencies": {
+            "numpy": "1.26.4"
+          },
+          "blocks": [],
+          "source_errors": []
+        }
+      ],
+      "003-v25": [
+        {
+          "ok": true,
+          "profile": "003-v25",
+          "python": "3.9.25",
+          "source_sha256": "ad026d3c1f30e1470b823b85521c65bf7148d5ef8558301e8250cf954235b96b",
+          "protocol": 1,
+          "mode": "local-empty",
+          "dependencies": {
+            "numpy": "1.26.4"
+          },
+          "blocks": [],
+          "source_errors": []
+        }
+      ],
+      "r181": [
+        {
+          "ok": true,
+          "python": "3.9.25",
+          "sdk": "0.0.4",
+          "protocol": 1
+        }
+      ],
+      "001": [
+        {
+          "ok": true,
+          "profile": "001",
+          "python": "3.9.25",
+          "source_sha256": "ca333bbcc92ee951a372ab2eb24ee1d55ece96950577e7567cae3563e7ce47ea",
+          "protocol": 1,
+          "mode": "local-empty",
+          "dependencies": {
+            "pydantic": "2.10.6",
+            "requests": "2.31.0",
+            "fastapi": "0.110.1",
+            "uvicorn": "0.29.0"
+          },
+          "blocks": [],
+          "source_errors": []
+        }
+      ]
+    },
+    "python": "3.9.25",
+    "hashseed": "0",
+    "trusted_config": {
+      "WEREWOLF_SDK_REQUEST_POLICY": "legacy",
+      "WEREWOLF_IFLOW_TRANSPORT_MODE": "off",
+      "WEREWOLF_CORE_SHADOW": "off",
+      "WEREWOLF_RELATION_SHADOW": "off",
+      "WEREWOLF_BAYES_MODE": "off",
+      "WEREWOLF_CSP_MODE": "off",
+      "WEREWOLF_SHARED_INTEL": "1",
+      "VILLAGER_OPENING_DISCIPLINE": "on",
+      "VILLAGER_CRISIS_DISCIPLINE": "on",
+      "VILLAGER_TERMINAL_VOTE": "off",
+      "VILLAGER_REPORT_DUEL": "on",
+      "VILLAGER_SPLIT_REPORT": "on",
+      "VILLAGER_PUBLIC_COORDINATION": "on",
+      "WOLF_TEAM_TACTICS": "off",
+      "WOLF_FAKE_SEER_MODE": "off",
+      "GOOD_TEAM_COORDINATION": "on",
+      "WITCH_STRATEGIC_MEDICINE": "on",
+      "SEER_R17_LEADERSHIP": "on",
+      "SEER_FIRST_DAY_GOLD_MODE": "brief",
+      "SEER_SKILL_SELECTION_MODE": "fast"
+    },
+    "model_mode": "empty",
+    "limits": "local decisions; no image recognition, remote evidence model or live LLM; trusted source process isolation not a hostile-code sandbox"
+  },
+  "counts": {
+    "fit": 2279,
+    "holdout": 718,
+    "validation": 704
+  },
+  "seed_groups": {
+    "fit": 73,
+    "holdout": 24,
+    "validation": 23
+  },
+  "files": {
+    "observations.jsonl": "e647764fbd8c01f93f559de941cfc05eb223907f98e63eff45b96c3cdc1871a4",
+    "labels.jsonl": "69ad380dc38a908c8d6bdcbe3764d89c8c1535544211c12aa2313314d757c8b4"
+  },
+  "limits": "Use only view as model input. IDs, split, policy, action, faction_win and hidden roles are offline metadata/labels. Split by seed, not individual actions; not calibrated live opponents."
+}

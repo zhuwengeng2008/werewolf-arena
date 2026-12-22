@@ -1,0 +1,14 @@
+{
+  "kind": "historical-public-aggregate-only",
+  "counts": {
+    "actual_wolf_hits": 76,
+    "baseline_wolf_hits": 83,
+    "candidate_wolf_hits": 84,
+    "good_or_invalid_to_wolf": 1,
+    "new_invalid": 0,
+    "samples": 126,
+    "wolf_to_good_or_invalid": 0
+  },
+  "limits": "fresh init per public vote prefix; reconstructed public observations, not exact original model/SDK history; no causal win estimate",
+  "note": "126 original replay rows are intentionally not public. Historical aggregates are non-reproducible from synthetic fixtures."
+}

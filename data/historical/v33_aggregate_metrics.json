@@ -1,0 +1,27 @@
+{
+  "record_type": "historical_aggregate_only",
+  "source_archive_sha256": "b04168c2b2740349c51af513e5a62bf3f0cbcaf5b5b2b1306c3208c62c9b21a9",
+  "note": "Original frozen evidence; fields suppressed to avoid exposing historical room IDs, comments and transcripts. Not rerun on sanitized public fixture.",
+  "raw_count": 252,
+  "accepted": 245,
+  "non_werewolf": 2,
+  "rejected_count": 5,
+  "recent_games": 9,
+  "public_prefix_counts": {
+    "historical_holdout": 21,
+    "recent_observation": 9,
+    "train": 72,
+    "validation": 24
+  },
+  "replay_counts": {
+    "actual_wolf_hits": 76,
+    "baseline_wolf_hits": 83,
+    "candidate_wolf_hits": 84,
+    "good_or_invalid_to_wolf": 1,
+    "new_invalid": 0,
+    "samples": 126,
+    "wolf_to_good_or_invalid": 0
+  },
+  "strategic_gate": "NO_GO_OR_INSUFFICIENT",
+  "targeted_gate": "NO_GO_OR_INSUFFICIENT"
+}

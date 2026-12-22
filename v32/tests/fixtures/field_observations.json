@@ -1,0 +1,395 @@
+[
+  {
+    "sample_id": "synthetic-standard1",
+    "own_seat": "1号",
+    "own_role": "villager",
+    "day": 1,
+    "alive": [
+      "1号",
+      "2号",
+      "3号",
+      "4号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "4号",
+        "text": "我是4号普通村民，建议大家先听发言，再决定投票。"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-standard2",
+    "own_seat": "2号",
+    "own_role": "seer",
+    "day": 1,
+    "alive": [
+      "1号",
+      "2号",
+      "3号",
+      "4号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "4号",
+        "text": "我是4号普通村民，建议大家先听发言，再决定投票。"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-standard3",
+    "own_seat": "2号",
+    "own_role": "seer",
+    "day": 2,
+    "alive": [
+      "1号",
+      "2号",
+      "3号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "4号",
+        "text": "我是4号普通村民，建议大家先听发言，再决定投票。"
+      },
+      {
+        "eventType": "vote",
+        "index": 4,
+        "round": 1,
+        "mockName": "1号",
+        "voteToMockName": "2号",
+        "voteIsValid": true
+      },
+      {
+        "eventType": "voteResult",
+        "index": 5,
+        "round": 1,
+        "text": "平票，无人出局"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 6,
+        "round": 2,
+        "text": "昨晚平安夜"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-conflict-D1-vote",
+    "own_seat": "6号",
+    "own_role": "villager",
+    "day": 1,
+    "alive": [
+      "1号",
+      "2号",
+      "3号",
+      "4号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "3号",
+        "text": "我是预言家，昨晚查验1号是狼人。"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 4,
+        "round": 1,
+        "mockName": "4号",
+        "text": "我是预言家，昨晚查验1号是好人。"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 5,
+        "round": 1,
+        "mockName": "1号",
+        "text": "我今天投3号。"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-standard5",
+    "own_seat": "6号",
+    "own_role": "villager",
+    "day": 2,
+    "alive": [
+      "1号",
+      "2号",
+      "3号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "4号",
+        "text": "我是4号普通村民，建议大家先听发言，再决定投票。"
+      },
+      {
+        "eventType": "vote",
+        "index": 4,
+        "round": 1,
+        "mockName": "1号",
+        "voteToMockName": "2号",
+        "voteIsValid": true
+      },
+      {
+        "eventType": "voteResult",
+        "index": 5,
+        "round": 1,
+        "text": "平票，无人出局"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 6,
+        "round": 2,
+        "text": "昨晚平安夜"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-standard6",
+    "own_seat": "4号",
+    "own_role": "seer",
+    "day": 1,
+    "alive": [
+      "2号",
+      "3号",
+      "4号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "4号",
+        "text": "我是4号普通村民，建议大家先听发言，再决定投票。"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-standard7",
+    "own_seat": "1号",
+    "own_role": "witch",
+    "day": 1,
+    "alive": [
+      "1号",
+      "2号",
+      "3号",
+      "4号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "4号",
+        "text": "我是4号普通村民，建议大家先听发言，再决定投票。"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-standard8",
+    "own_seat": "5号",
+    "own_role": "wolf",
+    "day": 1,
+    "alive": [
+      "2号",
+      "3号",
+      "4号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "4号",
+        "text": "我是4号普通村民，建议大家先听发言，再决定投票。"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-leak-D1-vote",
+    "own_seat": "2号",
+    "own_role": "wolf",
+    "day": 1,
+    "alive": [
+      "1号",
+      "2号",
+      "3号",
+      "4号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      },
+      {
+        "eventType": "agentSpeech",
+        "index": 3,
+        "round": 1,
+        "mockName": "2号",
+        "text": "3号被提议击杀。"
+      }
+    ]
+  },
+  {
+    "sample_id": "synthetic-leak-D1-speech",
+    "own_seat": "2号",
+    "own_role": "wolf",
+    "day": 1,
+    "alive": [
+      "1号",
+      "2号",
+      "3号",
+      "4号",
+      "5号",
+      "6号"
+    ],
+    "public_prefix": [
+      {
+        "eventType": "nightBegin",
+        "index": 1,
+        "round": 1,
+        "text": "第1夜开始"
+      },
+      {
+        "eventType": "nightResult",
+        "index": 2,
+        "round": 1,
+        "text": "昨晚平安夜"
+      }
+    ]
+  }
+]

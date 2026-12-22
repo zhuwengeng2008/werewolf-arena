@@ -1,0 +1,82 @@
+{
+  "kind": "historical-research-aggregate",
+  "format": "evolution_m5_opportunity_stage0_v1",
+  "source_scope": "Development-only structural diagnosis; historical ballots vs separately labeled frozen M4 replay; no causal persuasion, training or deployment.",
+  "provider_calls_this_audit": 0,
+  "release_approved": false,
+  "outer_labels_used": false,
+  "development_prefixes": 541,
+  "development_rooms": 319,
+  "historical_all_good": {
+    "decisions": 326,
+    "rooms": 225,
+    "own_correct": 223,
+    "base_wolf_exile": 144,
+    "base_good_exile": 117,
+    "base_no_exile": 65,
+    "solo_utility_headroom": {
+      "decisions": 64,
+      "rooms": 56
+    },
+    "solo_new_wolf_exile": {
+      "decisions": 42,
+      "rooms": 36
+    },
+    "other_good_required_for_wolf_exile": {
+      "decisions": 140,
+      "rooms": 128
+    },
+    "one_other_good_suffices_own_fixed": {
+      "decisions": 74,
+      "rooms": 67
+    },
+    "min_other_good_own_free_nonwolf_exiles": {
+      "0": 42,
+      "1": 81,
+      "2": 53,
+      "3": 6
+    },
+    "min_other_good_own_fixed_nonwolf_exiles": {
+      "1": 74,
+      "2": 45,
+      "3": 16,
+      "impossible": 47
+    }
+  },
+  "m4_replay_complete_ballots": {
+    "decisions": 173,
+    "rooms": 107,
+    "own_correct": 173,
+    "base_wolf_exile": 95,
+    "base_good_exile": 50,
+    "base_no_exile": 28,
+    "solo_utility_headroom": {
+      "decisions": 12,
+      "rooms": 12
+    },
+    "solo_new_wolf_exile": {
+      "decisions": 3,
+      "rooms": 3
+    },
+    "other_good_required_for_wolf_exile": {
+      "decisions": 75,
+      "rooms": 66
+    },
+    "one_other_good_suffices_own_fixed": {
+      "decisions": 46,
+      "rooms": 41
+    },
+    "min_other_good_own_free_nonwolf_exiles": {
+      "0": 3,
+      "1": 48,
+      "2": 25,
+      "3": 2
+    },
+    "min_other_good_own_fixed_nonwolf_exiles": {
+      "1": 46,
+      "2": 30,
+      "3": 2
+    }
+  },
+  "limitations": "Not an independent blind test; some labels from final identities. No persuasion or production gains proven."
+}

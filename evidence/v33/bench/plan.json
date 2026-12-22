@@ -1,0 +1,1361 @@
+{
+  "bayes": "on",
+  "group": "villager",
+  "kind": "frozen-plan",
+  "limits": "seed groups fixed before runs; synthetic pressure not field frequencies; no filtering based on candidate outcomes",
+  "model_sha256": "db7d2b6f00706c274a764efeecf001064b7b4def82f323939aae422c4f4eebef",
+  "plan_sha256": "f02431ef66cab234bfe2640880673d7227e9224b2c02645d9c4e6be08af9b486",
+  "rows": [
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "focus",
+        "2号": "003-v25",
+        "3号": "001",
+        "4号": "stress-v31",
+        "5号": "004",
+        "6号": "003"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "natural-mixed",
+      "seed": 1840000
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "004",
+        "2号": "003-v25",
+        "3号": "003",
+        "4号": "stress-v31",
+        "5号": "focus",
+        "6号": "l4-v31"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "natural-mixed",
+      "seed": 1840001
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "001",
+        "2号": "focus",
+        "3号": "l4-v31",
+        "4号": "stress-v31",
+        "5号": "003",
+        "6号": "004"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "natural-mixed",
+      "seed": 1840002
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "001",
+        "2号": "003-v25",
+        "3号": "l4-v31",
+        "4号": "focus",
+        "5号": "003",
+        "6号": "stress-v31"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "natural-mixed",
+      "seed": 1840003
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "stress-v31",
+        "2号": "003-v25",
+        "3号": "001",
+        "4号": "l4-v31",
+        "5号": "focus",
+        "6号": "003"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "natural-mixed",
+      "seed": 1840004
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "l4-v31",
+        "2号": "001",
+        "3号": "003-v25",
+        "4号": "focus",
+        "5号": "003",
+        "6号": "004"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "natural-mixed",
+      "seed": 1840005
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "dual-claim",
+        "2号": "focus",
+        "3号": "dual-claim",
+        "4号": "dual-claim",
+        "5号": "dual-claim",
+        "6号": "dual-claim"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "dual-claim",
+      "seed": 1840006
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "dual-claim",
+        "2号": "dual-claim",
+        "3号": "dual-claim",
+        "4号": "dual-claim",
+        "5号": "focus",
+        "6号": "dual-claim"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "dual-claim",
+      "seed": 1840007
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "focus",
+        "2号": "dual-claim",
+        "3号": "dual-claim",
+        "4号": "dual-claim",
+        "5号": "dual-claim",
+        "6号": "dual-claim"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "dual-claim",
+      "seed": 1840008
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "dual-claim",
+        "2号": "dual-claim",
+        "3号": "dual-claim",
+        "4号": "dual-claim",
+        "5号": "focus",
+        "6号": "dual-claim"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "dual-claim",
+      "seed": 1840009
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "dual-claim",
+        "2号": "dual-claim",
+        "3号": "dual-claim",
+        "4号": "dual-claim",
+        "5号": "focus",
+        "6号": "dual-claim"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "dual-claim",
+      "seed": 1840010
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "dual-claim",
+        "2号": "dual-claim",
+        "3号": "focus",
+        "4号": "dual-claim",
+        "5号": "dual-claim",
+        "6号": "dual-claim"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "dual-claim",
+      "seed": 1840011
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "wolf-recant",
+        "2号": "wolf-recant",
+        "3号": "focus",
+        "4号": "wolf-recant",
+        "5号": "wolf-recant",
+        "6号": "wolf-recant"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "wolf-recant",
+      "seed": 1840012
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "wolf-recant",
+        "2号": "wolf-recant",
+        "3号": "wolf-recant",
+        "4号": "focus",
+        "5号": "wolf-recant",
+        "6号": "wolf-recant"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "wolf-recant",
+      "seed": 1840013
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "wolf-recant",
+        "2号": "wolf-recant",
+        "3号": "focus",
+        "4号": "wolf-recant",
+        "5号": "wolf-recant",
+        "6号": "wolf-recant"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "wolf-recant",
+      "seed": 1840014
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "wolf-recant",
+        "2号": "wolf-recant",
+        "3号": "wolf-recant",
+        "4号": "wolf-recant",
+        "5号": "wolf-recant",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "wolf-recant",
+      "seed": 1840015
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "wolf-recant",
+        "2号": "focus",
+        "3号": "wolf-recant",
+        "4号": "wolf-recant",
+        "5号": "wolf-recant",
+        "6号": "wolf-recant"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "wolf-recant",
+      "seed": 1840016
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "wolf-recant",
+        "2号": "wolf-recant",
+        "3号": "wolf-recant",
+        "4号": "wolf-recant",
+        "5号": "wolf-recant",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "wolf-recant",
+      "seed": 1840017
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "focus",
+        "2号": "seer-recant",
+        "3号": "seer-recant",
+        "4号": "seer-recant",
+        "5号": "seer-recant",
+        "6号": "seer-recant"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "seer-recant",
+      "seed": 1840018
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "seer-recant",
+        "2号": "seer-recant",
+        "3号": "focus",
+        "4号": "seer-recant",
+        "5号": "seer-recant",
+        "6号": "seer-recant"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "seer-recant",
+      "seed": 1840019
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "seer-recant",
+        "2号": "seer-recant",
+        "3号": "seer-recant",
+        "4号": "seer-recant",
+        "5号": "focus",
+        "6号": "seer-recant"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "seer-recant",
+      "seed": 1840020
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "seer-recant",
+        "2号": "seer-recant",
+        "3号": "seer-recant",
+        "4号": "focus",
+        "5号": "seer-recant",
+        "6号": "seer-recant"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "seer-recant",
+      "seed": 1840021
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "seer-recant",
+        "2号": "focus",
+        "3号": "seer-recant",
+        "4号": "seer-recant",
+        "5号": "seer-recant",
+        "6号": "seer-recant"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "seer-recant",
+      "seed": 1840022
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "seer-recant",
+        "2号": "seer-recant",
+        "3号": "seer-recant",
+        "4号": "seer-recant",
+        "5号": "focus",
+        "6号": "seer-recant"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "seer-recant",
+      "seed": 1840023
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "focus",
+        "2号": "good-recant",
+        "3号": "good-recant",
+        "4号": "good-recant",
+        "5号": "good-recant",
+        "6号": "good-recant"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "good-recant",
+      "seed": 1840024
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "good-recant",
+        "2号": "good-recant",
+        "3号": "good-recant",
+        "4号": "focus",
+        "5号": "good-recant",
+        "6号": "good-recant"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "good-recant",
+      "seed": 1840025
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "good-recant",
+        "2号": "focus",
+        "3号": "good-recant",
+        "4号": "good-recant",
+        "5号": "good-recant",
+        "6号": "good-recant"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "good-recant",
+      "seed": 1840026
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "good-recant",
+        "2号": "good-recant",
+        "3号": "good-recant",
+        "4号": "good-recant",
+        "5号": "good-recant",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "good-recant",
+      "seed": 1840027
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "focus",
+        "2号": "good-recant",
+        "3号": "good-recant",
+        "4号": "good-recant",
+        "5号": "good-recant",
+        "6号": "good-recant"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "good-recant",
+      "seed": 1840028
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "good-recant",
+        "2号": "good-recant",
+        "3号": "good-recant",
+        "4号": "good-recant",
+        "5号": "good-recant",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "good-recant",
+      "seed": 1840029
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "focus",
+        "2号": "sole-seer",
+        "3号": "sole-seer",
+        "4号": "sole-seer",
+        "5号": "sole-seer",
+        "6号": "sole-seer"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-seer",
+      "seed": 1840030
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "sole-seer",
+        "2号": "sole-seer",
+        "3号": "sole-seer",
+        "4号": "sole-seer",
+        "5号": "focus",
+        "6号": "sole-seer"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-seer",
+      "seed": 1840031
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "focus",
+        "2号": "sole-seer",
+        "3号": "sole-seer",
+        "4号": "sole-seer",
+        "5号": "sole-seer",
+        "6号": "sole-seer"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-seer",
+      "seed": 1840032
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "sole-seer",
+        "2号": "sole-seer",
+        "3号": "focus",
+        "4号": "sole-seer",
+        "5号": "sole-seer",
+        "6号": "sole-seer"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-seer",
+      "seed": 1840033
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "sole-seer",
+        "2号": "sole-seer",
+        "3号": "focus",
+        "4号": "sole-seer",
+        "5号": "sole-seer",
+        "6号": "sole-seer"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-seer",
+      "seed": 1840034
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "sole-seer",
+        "2号": "sole-seer",
+        "3号": "sole-seer",
+        "4号": "sole-seer",
+        "5号": "sole-seer",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-seer",
+      "seed": 1840035
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "sole-wolf",
+        "2号": "sole-wolf",
+        "3号": "sole-wolf",
+        "4号": "focus",
+        "5号": "sole-wolf",
+        "6号": "sole-wolf"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-wolf",
+      "seed": 1840036
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "sole-wolf",
+        "2号": "sole-wolf",
+        "3号": "sole-wolf",
+        "4号": "sole-wolf",
+        "5号": "focus",
+        "6号": "sole-wolf"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-wolf",
+      "seed": 1840037
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "sole-wolf",
+        "2号": "sole-wolf",
+        "3号": "focus",
+        "4号": "sole-wolf",
+        "5号": "sole-wolf",
+        "6号": "sole-wolf"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-wolf",
+      "seed": 1840038
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "sole-wolf",
+        "2号": "sole-wolf",
+        "3号": "sole-wolf",
+        "4号": "sole-wolf",
+        "5号": "focus",
+        "6号": "sole-wolf"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-wolf",
+      "seed": 1840039
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "sole-wolf",
+        "2号": "sole-wolf",
+        "3号": "focus",
+        "4号": "sole-wolf",
+        "5号": "sole-wolf",
+        "6号": "sole-wolf"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-wolf",
+      "seed": 1840040
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "sole-wolf",
+        "2号": "sole-wolf",
+        "3号": "sole-wolf",
+        "4号": "sole-wolf",
+        "5号": "sole-wolf",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-wolf",
+      "seed": 1840041
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "focus",
+        "2号": "sole-mate",
+        "3号": "sole-mate",
+        "4号": "sole-mate",
+        "5号": "sole-mate",
+        "6号": "sole-mate"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-mate",
+      "seed": 1840042
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "sole-mate",
+        "2号": "sole-mate",
+        "3号": "sole-mate",
+        "4号": "sole-mate",
+        "5号": "sole-mate",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-mate",
+      "seed": 1840043
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "sole-mate",
+        "2号": "sole-mate",
+        "3号": "sole-mate",
+        "4号": "focus",
+        "5号": "sole-mate",
+        "6号": "sole-mate"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-mate",
+      "seed": 1840044
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "sole-mate",
+        "2号": "sole-mate",
+        "3号": "sole-mate",
+        "4号": "sole-mate",
+        "5号": "focus",
+        "6号": "sole-mate"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-mate",
+      "seed": 1840045
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "focus",
+        "2号": "sole-mate",
+        "3号": "sole-mate",
+        "4号": "sole-mate",
+        "5号": "sole-mate",
+        "6号": "sole-mate"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-mate",
+      "seed": 1840046
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "sole-mate",
+        "2号": "sole-mate",
+        "3号": "focus",
+        "4号": "sole-mate",
+        "5号": "sole-mate",
+        "6号": "sole-mate"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-mate",
+      "seed": 1840047
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "focus",
+        "2号": "sole-good",
+        "3号": "sole-good",
+        "4号": "sole-good",
+        "5号": "sole-good",
+        "6号": "sole-good"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-good",
+      "seed": 1840048
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "sole-good",
+        "2号": "sole-good",
+        "3号": "sole-good",
+        "4号": "sole-good",
+        "5号": "sole-good",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-good",
+      "seed": 1840049
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "sole-good",
+        "2号": "sole-good",
+        "3号": "sole-good",
+        "4号": "focus",
+        "5号": "sole-good",
+        "6号": "sole-good"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-good",
+      "seed": 1840050
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "sole-good",
+        "2号": "sole-good",
+        "3号": "focus",
+        "4号": "sole-good",
+        "5号": "sole-good",
+        "6号": "sole-good"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-good",
+      "seed": 1840051
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "sole-good",
+        "2号": "sole-good",
+        "3号": "focus",
+        "4号": "sole-good",
+        "5号": "sole-good",
+        "6号": "sole-good"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-good",
+      "seed": 1840052
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "sole-good",
+        "2号": "sole-good",
+        "3号": "sole-good",
+        "4号": "sole-good",
+        "5号": "focus",
+        "6号": "sole-good"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "sole-good",
+      "seed": 1840053
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "late-report",
+        "2号": "late-report",
+        "3号": "focus",
+        "4号": "late-report",
+        "5号": "late-report",
+        "6号": "late-report"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-report",
+      "seed": 1840054
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "late-report",
+        "2号": "focus",
+        "3号": "late-report",
+        "4号": "late-report",
+        "5号": "late-report",
+        "6号": "late-report"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-report",
+      "seed": 1840055
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "late-report",
+        "2号": "late-report",
+        "3号": "focus",
+        "4号": "late-report",
+        "5号": "late-report",
+        "6号": "late-report"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-report",
+      "seed": 1840056
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "late-report",
+        "2号": "late-report",
+        "3号": "late-report",
+        "4号": "late-report",
+        "5号": "late-report",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-report",
+      "seed": 1840057
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "late-report",
+        "2号": "late-report",
+        "3号": "focus",
+        "4号": "late-report",
+        "5号": "late-report",
+        "6号": "late-report"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-report",
+      "seed": 1840058
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "late-report",
+        "2号": "late-report",
+        "3号": "late-report",
+        "4号": "late-report",
+        "5号": "focus",
+        "6号": "late-report"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-report",
+      "seed": 1840059
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "late-fake",
+        "2号": "focus",
+        "3号": "late-fake",
+        "4号": "late-fake",
+        "5号": "late-fake",
+        "6号": "late-fake"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-fake",
+      "seed": 1840060
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "late-fake",
+        "2号": "late-fake",
+        "3号": "focus",
+        "4号": "late-fake",
+        "5号": "late-fake",
+        "6号": "late-fake"
+      },
+      "focus": [
+        "3号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-fake",
+      "seed": 1840061
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "focus",
+        "2号": "late-fake",
+        "3号": "late-fake",
+        "4号": "late-fake",
+        "5号": "late-fake",
+        "6号": "late-fake"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-fake",
+      "seed": 1840062
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "late-fake",
+        "2号": "late-fake",
+        "3号": "late-fake",
+        "4号": "late-fake",
+        "5号": "late-fake",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-fake",
+      "seed": 1840063
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "late-fake",
+        "2号": "focus",
+        "3号": "late-fake",
+        "4号": "late-fake",
+        "5号": "late-fake",
+        "6号": "late-fake"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-fake",
+      "seed": 1840064
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "late-fake",
+        "2号": "late-fake",
+        "3号": "late-fake",
+        "4号": "late-fake",
+        "5号": "late-fake",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "late-fake",
+      "seed": 1840065
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "coalition-independent",
+        "2号": "focus",
+        "3号": "coalition-follow",
+        "4号": "stress-v31",
+        "5号": "coalition-swing",
+        "6号": "l4-v31"
+      },
+      "focus": [
+        "2号"
+      ],
+      "kind": "replacement",
+      "scenario": "coalition",
+      "seed": 1840066
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "stress-v31",
+        "2号": "coalition-follow",
+        "3号": "coalition-skeptic",
+        "4号": "l4-v31",
+        "5号": "coalition-swing",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "coalition",
+      "seed": 1840067
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "focus",
+        "2号": "l4-v31",
+        "3号": "stress-v31",
+        "4号": "coalition-swing",
+        "5号": "coalition-follow",
+        "6号": "coalition-independent"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "coalition",
+      "seed": 1840068
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "stress-v31",
+        "2号": "l4-v31",
+        "3号": "coalition-independent",
+        "4号": "coalition-skeptic",
+        "5号": "focus",
+        "6号": "coalition-follow"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "coalition",
+      "seed": 1840069
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "coalition-swing",
+        "2号": "coalition-follow",
+        "3号": "stress-v31",
+        "4号": "focus",
+        "5号": "coalition-skeptic",
+        "6号": "coalition-independent"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "coalition",
+      "seed": 1840070
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "l4-v31",
+        "2号": "coalition-skeptic",
+        "3号": "coalition-swing",
+        "4号": "stress-v31",
+        "5号": "focus",
+        "6号": "coalition-independent"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "coalition",
+      "seed": 1840071
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "focus",
+        "2号": "three-alive",
+        "3号": "three-alive",
+        "4号": "three-alive",
+        "5号": "three-alive",
+        "6号": "three-alive"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "three-alive",
+      "seed": 1840072
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "three-alive",
+        "2号": "three-alive",
+        "3号": "three-alive",
+        "4号": "focus",
+        "5号": "three-alive",
+        "6号": "three-alive"
+      },
+      "focus": [
+        "4号"
+      ],
+      "kind": "replacement",
+      "scenario": "three-alive",
+      "seed": 1840073
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "focus",
+        "2号": "three-alive",
+        "3号": "three-alive",
+        "4号": "three-alive",
+        "5号": "three-alive",
+        "6号": "three-alive"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "three-alive",
+      "seed": 1840074
+    },
+    {
+      "answer": "empty",
+      "assignment": {
+        "1号": "three-alive",
+        "2号": "three-alive",
+        "3号": "three-alive",
+        "4号": "three-alive",
+        "5号": "focus",
+        "6号": "three-alive"
+      },
+      "focus": [
+        "5号"
+      ],
+      "kind": "replacement",
+      "scenario": "three-alive",
+      "seed": 1840075
+    },
+    {
+      "answer": "timely",
+      "assignment": {
+        "1号": "focus",
+        "2号": "three-alive",
+        "3号": "three-alive",
+        "4号": "three-alive",
+        "5号": "three-alive",
+        "6号": "three-alive"
+      },
+      "focus": [
+        "1号"
+      ],
+      "kind": "replacement",
+      "scenario": "three-alive",
+      "seed": 1840076
+    },
+    {
+      "answer": "timeout",
+      "assignment": {
+        "1号": "three-alive",
+        "2号": "three-alive",
+        "3号": "three-alive",
+        "4号": "three-alive",
+        "5号": "three-alive",
+        "6号": "focus"
+      },
+      "focus": [
+        "6号"
+      ],
+      "kind": "replacement",
+      "scenario": "three-alive",
+      "seed": 1840077
+    },
+    {
+      "answer": "empty",
+      "kind": "crossover",
+      "scenario": "direct-crossover",
+      "seed": 1840078
+    },
+    {
+      "answer": "timely",
+      "kind": "crossover",
+      "scenario": "direct-crossover",
+      "seed": 1840079
+    },
+    {
+      "answer": "timeout",
+      "kind": "crossover",
+      "scenario": "direct-crossover",
+      "seed": 1840080
+    },
+    {
+      "answer": "empty",
+      "kind": "crossover",
+      "scenario": "direct-crossover",
+      "seed": 1840081
+    }
+  ],
+  "version": "arena-lab-v3.3"
+}

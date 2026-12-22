@@ -1,0 +1,114 @@
+{
+  "method": "recognized_behavior_beta_1_1_train_only",
+  "schema": 1,
+  "rates": {
+    "intent_honor:good": {
+      "k": 74,
+      "mean": 0.9036144578313253,
+      "n": 81
+    },
+    "intent_honor:wolf": {
+      "k": 37,
+      "mean": 0.7450980392156863,
+      "n": 49
+    },
+    "seer_claim:seer": {
+      "k": 54,
+      "mean": 0.7746478873239436,
+      "n": 69
+    },
+    "seer_claim:seer:pressured": {
+      "k": 1,
+      "mean": 0.6666666666666666,
+      "n": 1
+    },
+    "seer_claim:seer:unpressured": {
+      "k": 53,
+      "mean": 0.7714285714285715,
+      "n": 68
+    },
+    "seer_claim:villager": {
+      "k": 0,
+      "mean": 0.005917159763313609,
+      "n": 167
+    },
+    "seer_claim:villager:unpressured": {
+      "k": 0,
+      "mean": 0.005917159763313609,
+      "n": 167
+    },
+    "seer_claim:witch": {
+      "k": 0,
+      "mean": 0.011494252873563218,
+      "n": 85
+    },
+    "seer_claim:witch:pressured": {
+      "k": 0,
+      "mean": 0.3333333333333333,
+      "n": 1
+    },
+    "seer_claim:witch:unpressured": {
+      "k": 0,
+      "mean": 0.011627906976744186,
+      "n": 84
+    },
+    "seer_claim:wolf": {
+      "k": 17,
+      "mean": 0.09836065573770492,
+      "n": 181
+    },
+    "seer_claim:wolf:pressured": {
+      "k": 2,
+      "mean": 0.3333333333333333,
+      "n": 7
+    },
+    "seer_claim:wolf:unpressured": {
+      "k": 15,
+      "mean": 0.09090909090909091,
+      "n": 174
+    },
+    "witch_claim:seer": {
+      "k": 0,
+      "mean": 0.014084507042253521,
+      "n": 69
+    },
+    "witch_claim:villager": {
+      "k": 0,
+      "mean": 0.005917159763313609,
+      "n": 167
+    },
+    "witch_claim:witch": {
+      "k": 12,
+      "mean": 0.14942528735632185,
+      "n": 85
+    },
+    "witch_claim:wolf": {
+      "k": 0,
+      "mean": 0.00546448087431694,
+      "n": 181
+    },
+    "wolf_same_vote": {
+      "k": 59,
+      "mean": 0.5042016806722689,
+      "n": 117
+    }
+  },
+  "train_rooms": [
+    "synthetic_room_001",
+    "synthetic_room_002",
+    "synthetic_room_003",
+    "synthetic_room_004",
+    "synthetic_room_005",
+    "synthetic_room_006",
+    "synthetic_room_007"
+  ],
+  "train_hashes": [
+    "81a6898e3b2d04cb5dd3762ef5bb67bbd95b6bd591463815d13bb91aeb912f27",
+    "21bac5ac19ed4395158178274e2127adc64db8b35cb0b93810caf9db0f1fb440",
+    "607c2fcf80adfa111c7939ec7f01c6ff1cee310f1dde28b707bfb3bebec3bdb7",
+    "6fe223407afe4d0701ed4b505de5c509aee9d4a904c6745ab1fd02bda3e04b9c",
+    "0a8d219aeeeec20b4ca840077ab70b1578583e469af29df6d466ff2cacf63d16",
+    "e246f7c1c8e36c5ec9523c6910e2d4347ad5d453db5b6c7e41943e4dfc1602c6",
+    "4bad197c3e63364a0e0a687942404cc3d583217ea85fcc742f49bc42b0497f24"
+  ]
+}

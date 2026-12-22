@@ -1,0 +1,5 @@
+team_good 1123100
+team_good 1123101
+team_good 1123102
+team_good 1123103
+{'pairs': 4, 'baseline_wins': 1, 'candidate_wins': 1, 'old_win_to_loss': 0, 'old_loss_to_win': 0, 'invalid_baseline': 0, 'invalid_candidate': 0}

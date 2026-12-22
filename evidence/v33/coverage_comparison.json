@@ -1,0 +1,24 @@
+{
+  "kind": "matched-coverage-comparison",
+  "plan_sha256": "582662f749ac37a89e9662ad56f2a5c5d5d97ef8478cb92eb814a59b31b01a54",
+  "games_per_condition": 72,
+  "ordinary": {
+    "focus_vote_competing_source_conflict": 0,
+    "focus_vote_three_alive": 6,
+    "focus_vote_source_conflict": 0,
+    "focus_vote_dual_claim": 10,
+    "focus_vote_cross_round": 41
+  },
+  "targeted": {
+    "focus_vote_competing_source_conflict": 11,
+    "focus_vote_three_alive": 13,
+    "focus_vote_source_conflict": 11,
+    "focus_vote_dual_claim": 49,
+    "focus_vote_cross_round": 25
+  },
+  "three_alive_scenario": {
+    "ordinary": 5,
+    "targeted": 11
+  },
+  "limits": "Matched seed/focus/model mode/calibration, different legal opponent behaviors; focus votes not games; coverage not win-rate or internal policy trigger."
+}

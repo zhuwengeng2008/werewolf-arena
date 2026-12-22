@@ -1,0 +1,86 @@
+{
+  "kind": "public-synthetic-fixture",
+  "rooms": [
+    {
+      "room": "synthetic_room_001",
+      "split": "train",
+      "sha256": "81a6898e3b2d04cb5dd3762ef5bb67bbd95b6bd591463815d13bb91aeb912f27",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_002",
+      "split": "train",
+      "sha256": "21bac5ac19ed4395158178274e2127adc64db8b35cb0b93810caf9db0f1fb440",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_003",
+      "split": "train",
+      "sha256": "607c2fcf80adfa111c7939ec7f01c6ff1cee310f1dde28b707bfb3bebec3bdb7",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_004",
+      "split": "train",
+      "sha256": "6fe223407afe4d0701ed4b505de5c509aee9d4a904c6745ab1fd02bda3e04b9c",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_005",
+      "split": "train",
+      "sha256": "0a8d219aeeeec20b4ca840077ab70b1578583e469af29df6d466ff2cacf63d16",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_006",
+      "split": "train",
+      "sha256": "e246f7c1c8e36c5ec9523c6910e2d4347ad5d453db5b6c7e41943e4dfc1602c6",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_007",
+      "split": "train",
+      "sha256": "4bad197c3e63364a0e0a687942404cc3d583217ea85fcc742f49bc42b0497f24",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_008",
+      "split": "validation",
+      "sha256": "8f764df188b3341b7f10ef46a5f8882cabaaa8b3b0bd811825283262fabf12be",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_009",
+      "split": "validation",
+      "sha256": "2f365b251a47120f5ee41a52595c4d6bc1feccd4dbbf4acfcb809588f4670939",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_010",
+      "split": "historical_holdout",
+      "sha256": "610f6ee10dc8ee834c65f458979d76712c49d3b08bf6cf198d52cc221f4aaefa",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_011",
+      "split": "historical_holdout",
+      "sha256": "975d08a49977e5c9656d1dc5db5cdda4d6d68a7e3d7f0ed2d8920be4093019bd",
+      "role": "villager"
+    },
+    {
+      "room": "synthetic_room_012",
+      "split": "historical_holdout",
+      "sha256": "ce2f3f721bc296179b9cfe33fa4a16d46f6a283abeb8b526f5251b60864feb73",
+      "role": "villager"
+    }
+  ],
+  "raw_count": 12,
+  "accepted": 12,
+  "recent_games": 0,
+  "public_prefix_counts": {
+    "train": 14,
+    "validation": 4,
+    "historical_holdout": 6
+  },
+  "privacy": "synthetic only; not actual 2026-12-06 game data"
+}

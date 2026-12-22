@@ -1,0 +1,498 @@
+{
+  "lab_sha256": "181ffef8dc789e65306c5a7ba593da8362e23b903e3252e46668421feff857c6",
+  "counts": {
+    "duel_games": 560,
+    "branch": 25,
+    "branch_win_change": 2,
+    "legacy": 3200,
+    "mixed_games": 120,
+    "self_pairs": 44,
+    "games": 818,
+    "games_r181": 578,
+    "notices": 35040,
+    "private_notices": 11930,
+    "private_deliveries": 13179,
+    "actions": 24651,
+    "invalid": 0,
+    "r181_actions": 6424,
+    "model_substitutes": 5038,
+    "protocol_normalizations": 495,
+    "math_decisions": 1017,
+    "timeouts": 0,
+    "dataset_actions": 3701
+  },
+  "profiles": {
+    "001": {
+      "roles:seer": 115,
+      "actions": 3786,
+      "probes": 0,
+      "normalized": 264,
+      "math": 0,
+      "roles:villager": 251,
+      "roles:witch": 119,
+      "roles:wolf": 233
+    },
+    "004": {
+      "roles:wolf": 236,
+      "actions": 3537,
+      "probes": 1615,
+      "normalized": 231,
+      "math": 0,
+      "roles:seer": 136,
+      "roles:villager": 217,
+      "roles:witch": 129
+    },
+    "003-v25": {
+      "roles:villager": 323,
+      "actions": 4685,
+      "probes": 0,
+      "normalized": 0,
+      "math": 1017,
+      "roles:seer": 159,
+      "roles:witch": 162,
+      "roles:wolf": 314
+    },
+    "003": {
+      "roles:wolf": 269,
+      "actions": 3604,
+      "probes": 0,
+      "normalized": 0,
+      "math": 0,
+      "roles:villager": 215,
+      "roles:seer": 115,
+      "roles:witch": 119
+    },
+    "l4-v31": {
+      "roles:wolf": 133,
+      "actions": 2055,
+      "probes": 0,
+      "normalized": 0,
+      "math": 0,
+      "roles:witch": 78,
+      "roles:villager": 161,
+      "roles:seer": 58
+    },
+    "stress-v31": {
+      "roles:seer": 30,
+      "actions": 560,
+      "probes": 0,
+      "normalized": 0,
+      "math": 0,
+      "roles:villager": 42,
+      "roles:wolf": 44
+    },
+    "r181": {
+      "roles:villager": 427,
+      "actions": 6424,
+      "probes": 3423,
+      "normalized": 0,
+      "math": 0,
+      "roles:wolf": 407,
+      "roles:witch": 211,
+      "roles:seer": 205
+    }
+  },
+  "results": {
+    "001-004": {
+      "summary": {
+        "pairs": 40,
+        "games": 80,
+        "a_wins": 44,
+        "b_wins": 36,
+        "a_win_rate": 0.55,
+        "seed_cluster_bootstrap_95": [
+          0.5,
+          0.6125
+        ],
+        "invalid_actions": 0,
+        "paired_a_both": 5,
+        "paired_b_both": 1,
+        "split": 34,
+        "by_mode": {
+          "empty": [
+            44,
+            80
+          ]
+        },
+        "a_by_role": {
+          "seer": [
+            5,
+            40
+          ],
+          "villager": [
+            10,
+            80
+          ],
+          "witch": [
+            5,
+            40
+          ],
+          "wolf": [
+            78,
+            80
+          ]
+        },
+        "timeouts": 0,
+        "probes": 653
+      },
+      "a_good_wins": 5,
+      "a_wolf_wins": 39,
+      "sha256": "57250ee660f2680000fe358d1b6eca024a733fd106ad2b615760fd7f7c7ca906"
+    },
+    "003v25-003": {
+      "summary": {
+        "pairs": 40,
+        "games": 80,
+        "a_wins": 44,
+        "b_wins": 36,
+        "a_win_rate": 0.55,
+        "seed_cluster_bootstrap_95": [
+          0.4625,
+          0.6375
+        ],
+        "invalid_actions": 0,
+        "paired_a_both": 9,
+        "paired_b_both": 5,
+        "split": 26,
+        "by_mode": {
+          "empty": [
+            44,
+            80
+          ]
+        },
+        "a_by_role": {
+          "villager": [
+            48,
+            80
+          ],
+          "seer": [
+            24,
+            40
+          ],
+          "witch": [
+            24,
+            40
+          ],
+          "wolf": [
+            40,
+            80
+          ]
+        },
+        "timeouts": 0,
+        "probes": 0
+      },
+      "a_good_wins": 24,
+      "a_wolf_wins": 20,
+      "sha256": "9a11ac17e650580c235f1d8bb7a53f4d53a62200823f32e42bb975a64ed1a16a"
+    },
+    "003v25-l4": {
+      "summary": {
+        "pairs": 40,
+        "games": 80,
+        "a_wins": 54,
+        "b_wins": 26,
+        "a_win_rate": 0.675,
+        "seed_cluster_bootstrap_95": [
+          0.575,
+          0.775
+        ],
+        "invalid_actions": 0,
+        "paired_a_both": 18,
+        "paired_b_both": 4,
+        "split": 18,
+        "by_mode": {
+          "empty": [
+            54,
+            80
+          ]
+        },
+        "a_by_role": {
+          "witch": [
+            27,
+            40
+          ],
+          "villager": [
+            54,
+            80
+          ],
+          "seer": [
+            27,
+            40
+          ],
+          "wolf": [
+            54,
+            80
+          ]
+        },
+        "timeouts": 0,
+        "probes": 0
+      },
+      "a_good_wins": 27,
+      "a_wolf_wins": 27,
+      "sha256": "57ffbd3b69fba6f0ea0659019d5d7b1c7ddae79fcd10f5e9151f453ed0462521"
+    },
+    "branch": {
+      "summary": {
+        "planned": 24,
+        "branched": 24,
+        "no_vote": 0,
+        "changed_winner": 2
+      },
+      "a_good_wins": null,
+      "a_wolf_wins": null,
+      "sha256": "1f3685e0ff38e83c8be64941505006e71c04e5f901ad9057d19ea42eb01c2d0e"
+    },
+    "cli-fork": {
+      "summary": null,
+      "a_good_wins": null,
+      "a_wolf_wins": null,
+      "sha256": "7e70859f53e257baf626243bb922f8362ee814171fa51fe8c12d2fb2a67fbcf7"
+    },
+    "mix": {
+      "summary": {
+        "games": 120,
+        "invalid": 0,
+        "good_wins": 55
+      },
+      "a_good_wins": null,
+      "a_wolf_wins": null,
+      "sha256": "65b939c5b0cd4dd189dea8be3c4f305f7948d47c1b2d7b1bb68bedae39cc8b14"
+    },
+    "r181-001": {
+      "summary": {
+        "pairs": 40,
+        "games": 80,
+        "a_wins": 28,
+        "b_wins": 52,
+        "a_win_rate": 0.35,
+        "seed_cluster_bootstrap_95": [
+          0.275,
+          0.425
+        ],
+        "invalid_actions": 0,
+        "paired_a_both": 0,
+        "paired_b_both": 12,
+        "split": 28,
+        "by_mode": {
+          "empty": [
+            28,
+            80
+          ]
+        },
+        "a_by_role": {
+          "seer": [
+            28,
+            40
+          ],
+          "witch": [
+            28,
+            40
+          ],
+          "villager": [
+            56,
+            80
+          ],
+          "wolf": [
+            0,
+            80
+          ]
+        },
+        "timeouts": 0,
+        "probes": 683
+      },
+      "a_good_wins": 28,
+      "a_wolf_wins": 0,
+      "sha256": "9d00e2fb22eaf1f3cb3376414d5b7eb1779c9c8d59754803db78cade92e2553d"
+    },
+    "r181-003": {
+      "summary": {
+        "pairs": 40,
+        "games": 80,
+        "a_wins": 24,
+        "b_wins": 56,
+        "a_win_rate": 0.3,
+        "seed_cluster_bootstrap_95": [
+          0.21250000000000002,
+          0.4
+        ],
+        "invalid_actions": 0,
+        "paired_a_both": 3,
+        "paired_b_both": 19,
+        "split": 18,
+        "by_mode": {
+          "empty": [
+            24,
+            80
+          ]
+        },
+        "a_by_role": {
+          "villager": [
+            28,
+            80
+          ],
+          "witch": [
+            14,
+            40
+          ],
+          "seer": [
+            14,
+            40
+          ],
+          "wolf": [
+            20,
+            80
+          ]
+        },
+        "timeouts": 0,
+        "probes": 668
+      },
+      "a_good_wins": 14,
+      "a_wolf_wins": 10,
+      "sha256": "39e8e4376bc84ce02d5403f95a30237153a2c21ef58eb16551da81f0e3410a2f"
+    },
+    "r181-003v25": {
+      "summary": {
+        "pairs": 40,
+        "games": 80,
+        "a_wins": 39,
+        "b_wins": 41,
+        "a_win_rate": 0.4875,
+        "seed_cluster_bootstrap_95": [
+          0.3875,
+          0.575
+        ],
+        "invalid_actions": 0,
+        "paired_a_both": 7,
+        "paired_b_both": 8,
+        "split": 25,
+        "by_mode": {
+          "empty": [
+            39,
+            80
+          ]
+        },
+        "a_by_role": {
+          "villager": [
+            26,
+            80
+          ],
+          "seer": [
+            13,
+            40
+          ],
+          "witch": [
+            13,
+            40
+          ],
+          "wolf": [
+            52,
+            80
+          ]
+        },
+        "timeouts": 0,
+        "probes": 625
+      },
+      "a_good_wins": 13,
+      "a_wolf_wins": 26,
+      "sha256": "5ea4665813d9372ea09e6ac686e13a4b75b37416d8765e300ba2c3da57c22d36"
+    },
+    "r181-004": {
+      "summary": {
+        "pairs": 40,
+        "games": 80,
+        "a_wins": 13,
+        "b_wins": 67,
+        "a_win_rate": 0.1625,
+        "seed_cluster_bootstrap_95": [
+          0.09999999999999998,
+          0.2375
+        ],
+        "invalid_actions": 0,
+        "paired_a_both": 0,
+        "paired_b_both": 27,
+        "split": 13,
+        "by_mode": {
+          "empty": [
+            13,
+            80
+          ]
+        },
+        "a_by_role": {
+          "villager": [
+            26,
+            80
+          ],
+          "witch": [
+            13,
+            40
+          ],
+          "seer": [
+            13,
+            40
+          ],
+          "wolf": [
+            0,
+            80
+          ]
+        },
+        "timeouts": 0,
+        "probes": 1230
+      },
+      "a_good_wins": 13,
+      "a_wolf_wins": 0,
+      "sha256": "921647d3bb952e3daaccfc68ecc2ebe40b42f19a1cf788bbf232fc7d2a5c54c1"
+    },
+    "self_pair": {
+      "summary": {
+        "pairs": 36,
+        "baseline_wins": 17,
+        "candidate_wins": 17,
+        "old_win_to_loss": 0,
+        "old_loss_to_win": 0,
+        "invalid_baseline": 0,
+        "invalid_candidate": 0
+      },
+      "a_good_wins": null,
+      "a_wolf_wins": null,
+      "sha256": "3fcf9e56b99a42810f974cdfdf1a82a87162f54b6f722f334340e0efea67ac85"
+    },
+    "team_good": {
+      "summary": {
+        "pairs": 4,
+        "baseline_wins": 1,
+        "candidate_wins": 1,
+        "old_win_to_loss": 0,
+        "old_loss_to_win": 0,
+        "invalid_baseline": 0,
+        "invalid_candidate": 0
+      },
+      "a_good_wins": null,
+      "a_wolf_wins": null,
+      "sha256": "2d0b2147a52dcfdac6671d5f971e27191c4c60ff78883cf87936fe1660ccbbd3"
+    },
+    "team_wolf": {
+      "summary": {
+        "pairs": 4,
+        "baseline_wins": 4,
+        "candidate_wins": 4,
+        "old_win_to_loss": 0,
+        "old_loss_to_win": 0,
+        "invalid_baseline": 0,
+        "invalid_candidate": 0
+      },
+      "a_good_wins": null,
+      "a_wolf_wins": null,
+      "sha256": "50edd64532abff5e4b50f13f6ca1cb41b6a7ecd9434d57f03419cca77d963d1a"
+    }
+  },
+  "dataset_counts": {
+    "fit": 2279,
+    "holdout": 718,
+    "validation": 704
+  },
+  "dataset_groups": {
+    "fit": 73,
+    "holdout": 24,
+    "validation": 23
+  }
+}

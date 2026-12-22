@@ -1,0 +1,23 @@
+{
+  "duel_games": 560,
+  "branch": 25,
+  "branch_win_change": 2,
+  "legacy": 3200,
+  "mixed_games": 120,
+  "self_pairs": 44,
+  "games": 818,
+  "games_r181": 578,
+  "notices": 35040,
+  "private_notices": 11930,
+  "private_deliveries": 13179,
+  "actions": 24651,
+  "invalid": 0,
+  "r181_actions": 6424,
+  "model_substitutes": 5038,
+  "protocol_normalizations": 495,
+  "math_decisions": 1017,
+  "timeouts": 0,
+  "dataset_actions": 3701
+}
+dataset groups {'fit': 73, 'holdout': 24, 'validation': 23}
+profiles {'001': {'roles:seer': 115, 'actions': 3786, 'probes': 0, 'normalized': 264, 'math': 0, 'roles:villager': 251, 'roles:witch': 119, 'roles:wolf': 233}, '004': {'roles:wolf': 236, 'actions': 3537, 'probes': 1615, 'normalized': 231, 'math': 0, 'roles:seer': 136, 'roles:villager': 217, 'roles:witch': 129}, '003-v25': {'roles:villager': 323, 'actions': 4685, 'probes': 0, 'normalized': 0, 'math': 1017, 'roles:seer': 159, 'roles:witch': 162, 'roles:wolf': 314}, '003': {'roles:wolf': 269, 'actions': 3604, 'probes': 0, 'normalized': 0, 'math': 0, 'roles:villager': 215, 'roles:seer': 115, 'roles:witch': 119}, 'l4-v31': {'roles:wolf': 133, 'actions': 2055, 'probes': 0, 'normalized': 0, 'math': 0, 'roles:witch': 78, 'roles:villager': 161, 'roles:seer': 58}, 'stress-v31': {'roles:seer': 30, 'actions': 560, 'probes': 0, 'normalized': 0, 'math': 0, 'roles:villager': 42, 'roles:wolf': 44}, 'r181': {'roles:villager': 427, 'actions': 6424, 'probes': 3423, 'normalized': 0, 'math': 0, 'roles:wolf': 407, 'roles:witch': 211, 'roles:seer': 205}}

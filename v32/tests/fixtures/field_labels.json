@@ -1,0 +1,71 @@
+[
+  {
+    "sample_id": "synthetic-standard1",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-standard2",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-standard3",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-conflict-D1-vote",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-standard5",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-standard6",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-standard7",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-standard8",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-leak-D1-vote",
+    "actual_target": "3号",
+    "actual_vote_valid": true,
+    "actual_target_role_after_game": "wolf",
+    "game_result": "lost"
+  },
+  {
+    "sample_id": "synthetic-leak-D1-speech",
+    "actual_speech": "昨晚3号被提议击杀。",
+    "observation": "synthetic leak grammar example",
+    "game_result": "lost"
+  }
+]

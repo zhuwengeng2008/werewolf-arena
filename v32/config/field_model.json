@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "method": "recognized_behavior_beta_1_1_train_only",
+  "train_rooms": [
+    "synthetic_public_ref_001",
+    "synthetic_public_ref_002",
+    "synthetic_public_ref_003",
+    "synthetic_public_ref_004",
+    "synthetic_public_ref_005",
+    "synthetic_public_ref_006",
+    "synthetic_public_ref_007",
+    "synthetic_public_ref_008",
+    "synthetic_public_ref_009",
+    "synthetic_public_ref_010",
+    "synthetic_public_ref_011",
+    "synthetic_public_ref_012",
+    "synthetic_public_ref_013",
+    "synthetic_public_ref_014",
+    "synthetic_public_ref_015",
+    "synthetic_public_ref_016",
+    "synthetic_public_ref_017",
+    "synthetic_public_ref_018",
+    "synthetic_public_ref_019",
+    "synthetic_public_ref_020",
+    "synthetic_public_ref_021",
+    "synthetic_public_ref_022",
+    "synthetic_public_ref_023",
+    "synthetic_public_ref_024",
+    "synthetic_public_ref_025",
+    "synthetic_public_ref_026",
+    "synthetic_public_ref_027",
+    "synthetic_public_ref_028",
+    "synthetic_public_ref_029",
+    "synthetic_public_ref_030"
+  ],
+  "train_hashes": [
+    "ff9ae050da4102cd4a8b96d358769d63b7344ec235c45dbaa4cd23444a82348e",
+    "be1c8cdb92bea4eaeabbacd57a41b3122b06794f52d9bd1032546c6c696e54ad",
+    "917872516401daabad68b1a6fb3cb840c15e8676c18482d0b49b74b569a8abc9",
+    "9aa7d90070240ad958de8d99cc0b36bde31f1efe8334102f0e3351645d884d45",
+    "b8ce562a793560cb4a8d8c3a696c316f8a0a0547199494a727958cdfa2c9d2dd",
+    "d0ebb948178ce605359dae48c5287a6d145bd3e22d864461f1f08bb4ae686a08",
+    "6e4ef06a38ecfb9146d8e42d7d531e3de367b3f9a38c9f1b594abc5dca0fe430",
+    "e9f302514ebd033e14ecd8f991f405cdfd2c90768f3984f1c71c20a263abea7a",
+    "37aea6677b5c9bef4ab182385b9b9f71c274ad313da3f4b9ae242869f07a65fa",
+    "10319f5a0951557c30f17c1776e3cb9e6cbd7e66e536bcb2166a8a2e55411181",
+    "beb19df3442d54792d1e348fd05aee7e5518e3fda274ecb9d4a647170ba5bdc6",
+    "bbcab13862a22230ddb3ae256f7aa6446d31a4d4cb7671fa944a15f5bc22e8ad",
+    "53b9b2bbae1660120459f7efa2db3d1d57fdb73790f0852cf383ff16e738a17c",
+    "0a3f08748a3a9e2e376132aba3484a2eb380faefe9788038eea8787fbd109216",
+    "b804fadd84ffaad56c40fb309fa25b5b9d0fa378b39fa6bd34b622422e00ca2a",
+    "b1adf8a585e3f468210245262262a15d503372df812af63b5ebec3e97e116472",
+    "71d8b478b92d679a385f1aa947955295d8c09bb327084a4bf29cc16a22d1bc8c",
+    "9952d674075829fd4b5b9c58292cdebbe7fcd90ac668be26962b7cba618d3ea6",
+    "3cd29717553796e6591fd3965d867dbd04e450cc7da0ffd2a27083ed73139a1c",
+    "b958e25031ba2c28ecf86da65bc2d99c2b98296d58cb9c7913b3e61b4b167d62",
+    "828f052465433ff69b20c44a7941f7e8d04264803c73726b97a68fd3764cd538",
+    "8bcf3c7ae36b9ad32608af8d7924a0606a3e150913562b1e33f4a502d81c7626",
+    "b64d49c2295f627f637c3ace375d66f5f89f501458942d958d2abd7aba23c472",
+    "86e68967819d0dd6f91f0097ce542c5d8b9af80aa3b3bf9b18d184c3c03cb8fe",
+    "7cb42a2400bf2176c25ccf6706a0eab4e46f968b92332cb0aec992dbd73ab18e",
+    "6c37750c06ffd9540d24df139ca44449227194a4d0a7a4f69553a6d2b9f83bbc",
+    "ddccf3af68835ab318c48c53036a97a95a9367f5c88e45ae1d77d13ffdc44893",
+    "0ef0dffe2256d6ab3bb512a81d47c2d48a8b277646cae7cfbbbacce5d69fa8ba",
+    "8d77542fae32c507ec04a4724ea57d39314a00d74b001af1778220a0f69edd0a",
+    "cd373b7d70b72d20e865c8b9b8ab33c25660dab8ef977c3d32c457acbbbb2de4"
+  ],
+  "rates": {
+    "intent_honor:good": {
+      "k": 8,
+      "n": 9,
+      "mean": 0.8181818181818182
+    },
+    "intent_honor:wolf": {
+      "k": 10,
+      "n": 11,
+      "mean": 0.8461538461538461
+    },
+    "seer_claim:seer": {
+      "k": 14,
+      "n": 17,
+      "mean": 0.7894736842105263
+    },
+    "seer_claim:seer:unpressured": {
+      "k": 14,
+      "n": 17,
+      "mean": 0.7894736842105263
+    },
+    "seer_claim:villager": {
+      "k": 0,
+      "n": 42,
+      "mean": 0.022727272727272728
+    },
+    "seer_claim:villager:unpressured": {
+      "k": 0,
+      "n": 42,
+      "mean": 0.022727272727272728
+    },
+    "seer_claim:witch": {
+      "k": 0,
+      "n": 21,
+      "mean": 0.043478260869565216
+    },
+    "seer_claim:witch:unpressured": {
+      "k": 0,
+      "n": 21,
+      "mean": 0.043478260869565216
+    },
+    "seer_claim:wolf": {
+      "k": 6,
+      "n": 43,
+      "mean": 0.15555555555555556
+    },
+    "seer_claim:wolf:pressured": {
+      "k": 0,
+      "n": 1,
+      "mean": 0.3333333333333333
+    },
+    "seer_claim:wolf:unpressured": {
+      "k": 6,
+      "n": 42,
+      "mean": 0.1590909090909091
+    },
+    "witch_claim:seer": {
+      "k": 0,
+      "n": 17,
+      "mean": 0.05263157894736842
+    },
+    "witch_claim:villager": {
+      "k": 0,
+      "n": 42,
+      "mean": 0.022727272727272728
+    },
+    "witch_claim:witch": {
+      "k": 4,
+      "n": 21,
+      "mean": 0.21739130434782608
+    },
+    "witch_claim:wolf": {
+      "k": 0,
+      "n": 43,
+      "mean": 0.022222222222222223
+    },
+    "wolf_same_vote": {
+      "k": 15,
+      "n": 20,
+      "mean": 0.7272727272727273
+    }
+  }
+}
